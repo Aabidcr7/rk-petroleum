@@ -106,9 +106,8 @@ export function HeroSection({ setCurrentPage }: HeroSectionProps) {
         {/* Animated backdrop with the custom background image of oil tanker vessel requested by user (100% crisp visibility) */}
         <div className="animated-backdrop absolute inset-0 z-0 opacity-100">
           <img 
-            src="https://flow-content.google/image/7f94da14-cbc3-45fa-8b4a-876069620929?Expires=1779727512&KeyName=labs-flow-prod-cdn-key&Signature=Mn1hqatsrWZeGwMTS0pKIEtzZsM"
-            alt="Oil Tanker Vessel Aerial View"
-            referrerPolicy="no-referrer"
+            src="/WhatsApp Image 2026-05-26 at 12.32.26 AM.jpeg"
+            alt="RK Petroleum Supply Vessel"
             className="w-full h-full object-cover opacity-100 scale-100"
           />
         </div>
@@ -157,9 +156,8 @@ export function HeroSection({ setCurrentPage }: HeroSectionProps) {
           {/* Rich maritime ocean wave backdrop matching the second attachment image & the energy/logistics theme */}
           <div className="absolute inset-0 z-0 select-none pointer-events-none">
             <img 
-              src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&q=80&w=1600"
+              src="/ocean_waves.jpg"
               alt="Deep ocean waves and sea foam"
-              referrerPolicy="no-referrer"
               className="w-full h-full object-cover"
             />
             {/* Soft cyan-teal-navy overlay to produce high contrast and allow white text to glow */}
@@ -318,9 +316,8 @@ export function HeroSection({ setCurrentPage }: HeroSectionProps) {
               {/* Visual illustration slot - Map or Aerial Ocean shipping */}
               <div className="relative h-48 w-full overflow-hidden rounded-[20px] mb-6">
                 <img 
-                  src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&q=80&w=600" 
+                  src="/ocean_waves.jpg" 
                   alt="Marine Tanker Dispatch Routes" 
-                  referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transition-transform duration-[1.2s] group-hover:scale-[1.06]"
                 />
                 <div className="absolute inset-0 bg-neutral-900/10" />
@@ -357,9 +354,8 @@ export function HeroSection({ setCurrentPage }: HeroSectionProps) {
               {/* Visual refinery image representation */}
               <div className="relative h-40 w-full md:w-56 overflow-hidden rounded-[20px] shrink-0">
                 <img 
-                  src="https://i.postimg.cc/gJjqkcSV/Chat-GPT-Image-May-25-2026-05-34-11-PM.png"
+                  src="/oil_refinery.png"
                   alt="Oil Refining Facility" 
-                  referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transition-transform duration-[1.2s] group-hover:scale-[1.06]"
                 />
                 <div className="absolute inset-0 bg-neutral-900/15" />
@@ -424,9 +420,8 @@ export function HeroSection({ setCurrentPage }: HeroSectionProps) {
               {/* Visual lab checking depiction */}
               <div className="relative h-32 w-full md:w-52 overflow-hidden rounded-[20px] shrink-0">
                 <img 
-                  src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&q=80&w=650" 
+                  src="/lab_checking.jpg" 
                   alt="Laboratory Assays Checked" 
-                  referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transition-transform duration-[1.2s] group-hover:scale-[1.06]"
                 />
                 <div className="absolute inset-0 bg-neutral-900/15" />

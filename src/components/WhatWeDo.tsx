@@ -126,9 +126,8 @@ export function WhatWeDo({ setCurrentPage }: WhatWeDoProps) {
       {/* Background Image: fully visible as requested */}
       <div className="absolute inset-0 z-0 select-none pointer-events-none">
         <img 
-          src="https://i.postimg.cc/gJjqkcSV/Chat-GPT-Image-May-25-2026-05-34-11-PM.png"
+          src="/oil_refinery.png"
           alt="What We Do Operations Background"
-          referrerPolicy="no-referrer"
           className="w-full h-full object-cover opacity-100"
         />
       </div>

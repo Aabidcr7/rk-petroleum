@@ -18,37 +18,37 @@ export function ProductCatalog({ onSelectProductForQuote }: ProductCatalogProps)
       name: 'Diesel',
       desc: 'Reliable diesel solutions for industrial operations, transportation, and commercial applications.',
       tags: ['Industrial', 'Transportation'],
-      image: 'https://i.postimg.cc/jqpf743w/Chat-GPT-Image-May-25-2026-05-52-16-PM.png'
+      image: '/gasoil.png'
     },
     {
       name: 'Gas Oil',
       desc: 'High-quality gas oil products designed for efficient energy performance and operational consistency.',
       tags: ['Efficient', 'Energy Performance'],
-      image: 'https://i.postimg.cc/9XRT0nby/Chat-GPT-Image-May-25-2026-05-52-07-PM.png'
+      image: '/fuel_oil.png'
     },
     {
       name: 'White Spirit',
       desc: 'Industrial-grade white spirit suitable for various manufacturing and commercial applications.',
       tags: ['Manufacturing', 'Solvent'],
-      image: 'https://i.postimg.cc/59hzCSKF/Chat-GPT-Image-May-25-2026-05-52-21-PM.png'
+      image: '/lubricants.png'
     },
     {
       name: 'Naphtha',
       desc: 'Versatile petroleum solutions supporting industrial processing and energy requirements.',
       tags: ['Feedstock', 'Processing'],
-      image: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&q=80&w=600'
+      image: '/lab_checking.jpg'
     },
     {
       name: 'Base Oil',
       desc: 'Quality base oil products developed for industrial lubrication and manufacturing sectors.',
       tags: ['Lubrication', 'Manufacturing'],
-      image: 'https://i.postimg.cc/zDshgF2y/Chat-GPT-Image-May-25-2026-05-52-27-PM.png'
+      image: '/bitumen.png'
     },
     {
       name: 'Fuel Oil',
       desc: 'Efficient fuel oil supply solutions designed for industrial and large-scale operational use.',
       tags: ['Bulk Power', 'Heavy Industry'],
-      image: 'https://i.postimg.cc/jqpf743w/Chat-GPT-Image-May-25-2026-05-52-16-PM.png'
+      image: '/gasoil.png'
     }
   ];
 

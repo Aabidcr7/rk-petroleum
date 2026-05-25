@@ -161,9 +161,8 @@ export function AboutUsSection({ setCurrentPage }: AboutUsSectionProps) {
       <div className="relative overflow-hidden min-h-[600px] pt-28 md:pt-36 pb-16 sm:pb-24 border-b border-neutral-100">
         <div className="absolute inset-0 z-0 select-none pointer-events-none">
           <img 
-            src="https://flow-content.google/image/4f122547-1ba6-4ba3-aa48-6db24f7e0197?Expires=1779729678&KeyName=labs-flow-prod-cdn-key&Signature=O5eftCPV7C2mVBUdX5UPrTSSrC4"
+            src="/about_backdrop.png"
             alt="R K Petroleum FZC Operations Facility Background"
-            referrerPolicy="no-referrer"
             className="w-full h-full object-cover opacity-100"
           />
         </div>
