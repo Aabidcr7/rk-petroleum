@@ -1,0 +1,6 @@
+{
+  "name": "R K Petroleum FZC",
+  "description": "Premier global petroleum, petrochemicals, and solvents trading firm offering bunkering, logistics, and supply chain solutions with high-vis industrial efficiency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

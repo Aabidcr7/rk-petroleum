@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,100..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Google Sans Flex";
+  --font-display: "Google Sans Flex";
+  --font-heading: "Google Sans Flex";
+  --font-mono: "Google Sans Flex";
+  
+  --color-neo: #39ff14;
+  --color-neo-dark: #1b8a05;
+  --color-slate-black: #0a0e12;
+}
+
+@layer base {
+  body {
+    font-family: "Google Sans Flex" !important;
+    background-color: #fafafa;
+    color: #171717;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Google Sans Flex" !important;
+  }
+
+  /* Force font-weight 400 globally on all text elements and override family */
+  *, *::before, *::after {
+    font-weight: 400 !important;
+    font-family: "Google Sans Flex" !important;
+  }
+}
+
+/* Hide scrollbar completely in all viewports/breakpoints */
+html, body {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+::-webkit-scrollbar {
+  display: none !important; /* Safari, Chrome, Opera */
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Custom micro-animations */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(57, 255, 20, 0.6);
+  }
+}
+
+.highvis-glow {
+  animation: pulse-glow 3s infinite;
+}
+
+/* Base custom utility patterns */
+.neon-border {
+  border-color: rgba(57, 255, 20, 0.4);
+}
+.neon-border:hover {
+  border-color: #39ff14;
+  box-shadow: 0 0 10px rgba(57, 255, 20, 0.2);
+}
